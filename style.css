@@ -55,3 +55,12 @@ footer{padding:2rem 1.35rem;text-align:center;font-size:1.05rem;color:var(--soft
 .next[href^=abq] img{object-position:50% 60%}.next[href^=solomon] img{object-position:50% 70%}.next[href^=bohm] img{object-position:50% 35%}.next[href^=barbirolli] img{object-position:50% 65%}.next[href^=furtwangler] img{object-position:50% 40%}
 .intro h1{text-wrap:balance}
 .also{text-align:center;padding:2.6rem 1.35rem 0;font-size:1.2rem}
+.next.plain{grid-template-columns:1fr;text-align:center}
+.next.plain div{padding:clamp(2rem,5vw,3.6rem) 1.35rem;align-self:center;justify-self:center}
+.next.plain em{font-size:.6em;text-wrap:balance}
+.page{padding-bottom:0}
+.page .up{font:italic 500 1.4rem/1.3 Cormorant,Georgia,serif;margin:0 0 1.2rem}
+.page .up a{text-decoration-thickness:1px;text-underline-offset:.25em}
+.page .meta{font-size:1.05rem}
+main h2{text-wrap:balance}
+@media print{.page{text-align:left}}
